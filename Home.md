@@ -1,3 +1,5 @@
 Welcome to the WeyOgSLittleBugs wiki!
 
-Characters pages
+## Characters pages
+
+[WeyOg]
